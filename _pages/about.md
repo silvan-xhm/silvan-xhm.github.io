@@ -16,6 +16,7 @@ redirect_from:
 <section class="home-section" id="news" aria-labelledby="news-title">
   <div class="section-heading"><h2 id="news-title"><span class="heading-icon" aria-hidden="true">&#128293;</span> News</h2></div>
   <ul class="news-list">
+    <li><time datetime="2026-12-01">2026.12:</time> <span aria-hidden="true">&#127881;</span> Our <a href="https://arxiv.org/abs/2611.41643">HoloMotion-2 technical report</a> is available on arXiv.</li>
     <li><time datetime="2026-10">2026.10:</time> <span aria-hidden="true">&#127881;</span> <a href="https://arxiv.org/abs/2610.32909">HoloBoxing</a> is available on arXiv.</li>
     <li><time datetime="2026-05">2026.05:</time> <span aria-hidden="true">&#127881;</span> Our <a href="https://arxiv.org/abs/2605.15336">HoloMotion-1 technical report</a> is available on arXiv.</li>
     <li><time datetime="2025-09">2025.09:</time> <span aria-hidden="true">&#127881;</span> Joined Horizon Robotics Lab as a research intern.</li>
@@ -24,6 +25,17 @@ redirect_from:
 
 <section class="home-section" id="publications" aria-labelledby="publications-title">
   <div class="section-heading"><h2 id="publications-title"><span class="heading-icon" aria-hidden="true">&#128221;</span> Publications</h2></div>
+  <article class="paper-box" id="holomotion-2">
+    <a class="paper-box-image" href="{{ '/images/holomotion-2-framework.png' | relative_url }}" aria-label="View the full HoloMotion-2 framework figure">
+      <img src="{{ '/images/holomotion-2-framework.png' | relative_url }}" width="1710" height="555" alt="Official HoloMotion-2 framework diagram." loading="lazy">
+    </a>
+    <div class="paper-box-text">
+      <h3><a href="https://arxiv.org/abs/2611.41643">HoloMotion-2 Technical Report</a></h3>
+      <p class="authors">Liu Liu, <strong>Xihan Ma</strong>, Lulu Cao, Xuyuan Miao, Bo Zhang, Zhengchen Wu, Min Du, Kaihui Wang, Yucheng Wang, Zhizhong Su</p>
+      <p class="paper-meta">Technical report, arXiv, 2026</p>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2611.41643"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a><a href="https://github.com/HorizonRobotics/HoloMotion"><i class="fab fa-github" aria-hidden="true"></i> Code</a><a href="https://horizonrobotics.github.io/robot_lab/holomotion_2/"><i class="fas fa-globe" aria-hidden="true"></i> Project</a></div>
+    </div>
+  </article>
   <article class="paper-box" id="holoboxing">
     <a class="paper-box-image" href="{{ '/images/holoboxing-paper.png' | relative_url }}" aria-label="View the full HoloBoxing paper figure">
       <img src="{{ '/images/holoboxing-paper.png' | relative_url }}" width="1400" height="681" alt="Six frames of simulated humanoid boxing from the HoloBoxing paper, with red and blue opponents." loading="eager">
